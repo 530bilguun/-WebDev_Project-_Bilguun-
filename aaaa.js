@@ -5,7 +5,6 @@ function validateForm() {
   let message = document.getElementById("message").value.trim();
   let errorElement = document.getElementById("error");
 
-  // Standard email validation pattern
   let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   if (name === "") {
