@@ -54,6 +54,14 @@
       if (x == "") {
         document.getElementById("error").innerHTML = "Name must be filled out";
         return false;
+      let y = document.getElementById("email").value;
+      if (y == "") {
+        document.getElementById("error").innerHTML = "Email must be filled out";
+        return false;
+      let y = document.getElementById("message").value;
+      if (y == "") {
+        document.getElementById("error").innerHTML = "Message wasn't given, Please type a message";
+        return false;
       }
     }
   </script>
