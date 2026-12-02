@@ -55,6 +55,11 @@
         document.getElementById("error").innerHTML = "Name must be filled out";
         return false;
       }
+      let y = document.getElementById("message").value;
+      if (y == "") {
+        document.getElementById("error").innerHTML = "Please type message";
+        return false;
+      }
     }
   </script>
 
